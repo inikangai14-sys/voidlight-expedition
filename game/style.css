@@ -1,0 +1,33 @@
+/* VOIDLIGHT EXPEDITION — page chrome around the game canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04060d;
+  color: #dfeaff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 12px 24px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #26346e;
+  border-radius: 10px;
+  background: #05070f;
+  cursor: crosshair;
+}
+
+.under {
+  margin: 10px 2px 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #8fb4ff;
+}
